@@ -1,0 +1,10 @@
+transformers
+scikit-learn
+numpy
+pandas
+faiss-cpu
+tree-sitter
+tree-sitter-languages
+requests
+tqdm
+google-generativeai
