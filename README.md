@@ -34,3 +34,5 @@ Experiments are designed around the same practical setting emphasized in the pap
      Use the command `python script/main.py` to launch the application.
 
 
+## Note
+This repo does not contain the entire codebase since my co-worker crashed his laptop and lost all of the works. These are only the remaining code of our project that I managed to store on my laptop and GG Drive. If you are working on this and find something unclear, feel free to contact me and we can complete it once again.
