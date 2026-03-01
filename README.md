@@ -1,14 +1,23 @@
 # NT221-Specialized_Project-Vulnerability_Detection
 
 ## Overview
+This repository is the implementation artifact for my **NT221 – Specialized Project**, focusing on **software vulnerability detection at the function level** using modern language-processing approaches.
 
-This repository contains source code and resources for applying Large Language Models (LLMs) to software vulnerability detection, developed as part of the NT221 – Specialized Project course.
+The project is grounded in (and reuses the research direction, experimental framing, and evaluation mindset from) our published study:
 
-The implementation in this repo is grounded in and derived from the research effort presented in the following paper. In other words, this course project follows the same scientific objective and reuses the study’s ideas/experimental direction to reproduce, apply, and extend the work in an academic setting:
+> **[1]** Tran Dinh, K., et al. *“An Empirical Review of the Effectiveness of Different Language Processing Approaches in Software Code Vulnerability Detection”*. **ACIIDS 2025**, Springer (LNAI 15683), pp. 301–313. DOI: 10.1007/978-981-96-6008-7_22.
 
-> **[1]** Tran Dinh, K., Bui Vuong Tam, A., Nguyen Vo Tien, L., Nguyen Phan Quoc, D., To, Trong-Nghia, Phan The Duy, P., and Van-Hau Pham, *"An Empirical Review of the Effectiveness of Different Language Processing Approaches in Software Code Vulnerability Detection"*. In **Intelligent Information and Database Systems (ACIIDS 2025)**, Lecture Notes in Computer Science (LNAI), vol. 15683, pp. 301–313. Springer, 2025. DOI: [10.1007/978-981-96-6008-7_22](https://doi.org/10.1007/978-981-96-6008-7_22).
+### What this repo aims to do
+Following the paper’s research scope, this repo supports experiments and comparisons across:
+- **Hybrid NLP + Graph models** (e.g., transformer embeddings such as RoBERTa/CodeBERT combined with graph neural networks like GAT/GGNN) for vulnerability classification.
+- **LLM-based detection** using **prompt engineering** (zero-shot) to label code as **Vulnerable** or **Non-vulnerable**.
+- A **comparative evaluation** of LLM approaches versus hybrid NLP+Graph approaches under a consistent setup.
 
----
+### Dataset & task setting
+Experiments are designed around the same practical setting emphasized in the paper:
+- **Function-level binary classification** (vulnerable vs non-vulnerable)
+- Evaluation on **Big-Vul**, a large real-world C/C++ vulnerability dataset linked to CVEs
+- Emphasis on realistic constraints (e.g., class imbalance, applicability considerations)
 
 ## Directory and File Structure
 
